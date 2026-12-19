@@ -1,0 +1,54 @@
+{
+  "app_name": "USB Studio",
+  "package_name": "usb-studio",
+  "bin_name": "usb-studio",
+  "version": "0.1.0",
+  "description": "Non-root USB-C OTG BadUSB X-Ray, HID/MIDI Sniffer with HID Shield, Cable Power Sag Tester, Fake-Flash Honesty Lab & 3-Model INT8 ML",
+  "store": {
+    "summary": "USB-C OTG BadUSB X-Ray, HID/MIDI Sniffer, Cable/Flash Honesty Lab & 3-Model ML",
+    "description": "USB Studio is a non-root USB-C OTG security, HID/MIDI protocol, cable power, and flash storage honesty lab for CardputerZero: live binary USB Descriptor Tree dissection and BadUSB/Rubber Ducky/RNDIS covert-cable auditing (Grade A-F), live external USB HID/Gamepad/RFID/MIDI sniffer with EVIOCGRAB HID Shield (never blocking CardputerZero's internal keyboard), BQ27220 Data+Power vs Charge-Only cable and voltage-sag testing, read-only MBR/GPT/FAT32/exFAT/ext4 X-Ray with suspicious-file scanning and non-destructive free-space CRC32 fake-capacity flash probing, 6 Guided Missions, 3 embedded INT8 neural models (13.6 KiB, 0 allocs), and opt-in 24-tool MCP.",
+    "locales": {
+      "en": {
+        "title": "USB Studio",
+        "summary": "USB-C OTG BadUSB X-Ray, HID/MIDI Sniffer, Cable/Flash Honesty Lab & 3-Model ML"
+      },
+      "ru": {
+        "title": "USB Studio",
+        "summary": "USB-C OTG рентген BadUSB, HID/MIDI сниффер, тест кабелей/флешек и 3 ML"
+      },
+      "zh-CN": {
+        "title": "USB Studio",
+        "summary": "USB-C OTG BadUSB 透视、HID/MIDI 嗅探、线缆与扩容盘检测及 3 模型 ML"
+      }
+    },
+    "icon": "assets/images/usb-studio-icon.png",
+    "screenshots": [
+      "assets/screenshots/home_badusb.png",
+      "assets/screenshots/usb_radar.png",
+      "assets/screenshots/hid_sniffer.png",
+      "assets/screenshots/power_cable.png",
+      "assets/screenshots/flash_xray_fake.png",
+      "assets/screenshots/desc_tree.png"
+    ],
+    "categories": [
+      "Hardware & IoT",
+      "Development"
+    ],
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": false,
+      "additional_hardware": true,
+      "background_service": false,
+      "external_display": false
+    },
+    "author": {
+      "display_name": "Zhenya",
+      "github": "igenexxx"
+    },
+    "license": "MIT",
+    "share_code": "US42",
+    "source_repo": "https://github.com/igenexxx/usb-studio"
+  }
+}
